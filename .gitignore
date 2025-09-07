@@ -1,0 +1,62 @@
+############################
+# Java / Build
+############################
+*.class
+*.jar
+*.war
+*.ear
+
+# Build directories
+/target/
+/bin/
+/build/
+/dist/
+/out/
+
+############################
+# IDE Files
+############################
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# NetBeans
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+############################
+# Logs / Temp
+############################
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+
+############################
+# OS generated files
+############################
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+############################
+# Database Config
+############################
+# Exclude sensitive db.properties
+src/main/resources/db.properties
+
+# Allow example file (for reference)
+/src/main/resources/db.properties.example

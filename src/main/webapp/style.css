@@ -1,0 +1,53 @@
+@charset "UTF-8";
+/* BookBuddy Global Styles */
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: url('https://images.unsplash.com/photo-1529156069898-49953e39b3ac') no-repeat center center fixed;
+    background-size: cover;
+    backdrop-filter: blur(3px);
+    color: #212529;
+}
+
+.navbar {
+    background: linear-gradient(45deg, #2c3e50, #4ca1af);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+.container {
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    margin-top: 3rem;
+}
+
+.btn-fancy {
+    color: #fff;
+    background-image: linear-gradient(45deg, #2c3e50, #4ca1af);
+    border: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+.btn-fancy:hover {
+    transform: scale(1.05);
+    background-image: linear-gradient(45deg, #4ca1af, #2c3e50);
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.alert {
+    opacity: 0.95;
+    margin-top: 1rem;
+    font-weight: 500;
+    border-radius: 8px;
+    animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-10px); }
+    100% { opacity: 1; transform: translateY(0); }
+}

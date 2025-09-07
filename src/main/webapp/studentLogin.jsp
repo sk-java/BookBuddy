@@ -1,0 +1,72 @@
+<%@ page contentType="text/html;charset=UTF-8" language="java" %>
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>BookBuddy – Student Login</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body {
+            background: linear-gradient(45deg, #2c3e50, #4ca1af);
+            min-height: 100vh;
+        }
+        .login-card {
+            width: 400px;
+            background-color: #fff;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.2);
+        }
+        .btn-fancy {
+            color: #fff;
+            background-image: linear-gradient(45deg, #2c3e50, #4ca1af);
+            border: none;
+            font-weight: 500;
+            transition: all 0.3s ease;
+        }
+        .btn-fancy:hover {
+            transform: scale(1.05);
+            background-image: linear-gradient(45deg, #4ca1af, #2c3e50);
+        }
+    </style>
+</head>
+<body class="d-flex justify-content-center align-items-center">
+
+<%
+    String error = (String) request.getAttribute("errorMsg");
+    String success = (String) request.getAttribute("success");
+%>
+
+<div class="login-card">
+    <h4 class="text-center text-primary mb-3">👨🏻‍🎓 Student Login</h4>
+
+    <% if (error != null) { %>
+        <div class="alert alert-danger text-center"><%= error %></div>
+    <% } else if (success != null) { %>
+        <div class="alert alert-success text-center"><%= success %></div>
+    <% } %>
+
+    <form action="studentLogin" method="post">
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" name="email" class="form-control" required autofocus>
+        </div>
+
+        <div class="mb-3">
+            <label class="form-label">Password</label>
+            <input type="password" name="password" class="form-control" required>
+        </div>
+
+        <button type="submit" class="btn btn-fancy w-100">Login</button>
+
+        <a href="studentRegister.jsp" class="btn btn-link d-block text-center mt-3">
+            New Student? Register
+        </a>
+        <a href="<%=request.getContextPath()%>/home.html"
+           class="d-block text-center text-decoration-none mt-2 text-secondary">
+            ⬅️ Back to Home
+        </a>
+    </form>
+</div>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!-- Wrapper for setting background image -->
+<style>
+    body {
+        background-image: url('assets/images/library.jpg');
+        background-size: cover;
+        background-repeat: no-repeat;
+        background-position: center center;
+        min-height: 100vh;
+        margin: 0;
+        padding: 0;
+    }
+
+    /* Optional: Add global content container styling */
+    .page-container {
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 2rem;
+        border-radius: 12px;
+        margin-top: 1rem;
+    }
+</style>
